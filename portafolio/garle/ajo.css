@@ -1,0 +1,145 @@
+  body {
+    font-family: Arial, sans-serif;
+    background: #fffef5;
+    margin: 0;
+    padding: 20px;
+  }
+.carousel {
+  width: 100%;        /* ocupa todo el ancho */
+  height: 50vh;       /* solo la mitad de la pantalla */
+  overflow: hidden;   /* oculta lo que se salga */
+}
+
+.carousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* mantiene toda la imagen visible */
+  object-position: center center; /* centra el ajo */
+  display: block;
+  margin: 0 auto;
+
+}
+.card {
+  max-width: 90%;        /* evita que se salga del contenedor */
+  margin: 0 auto;        /* centra la tarjeta */
+  position: relative;    /* se queda dentro del flujo normal */
+  bottom: 0;             /* si la pusiste con absolute, quítalo */
+  border-radius: 10px;   /* opcional, esquinas suaves */
+  box-shadow: 0 4px 8px rgba(32, 12, 12, 0.2); /* sombra elegante */
+}
+
+
+  h2 {
+    text-align: center;
+    color: #556b2f;
+    margin-bottom: 15px;
+  }
+
+  /* Tabla de beneficios */
+  .garlic-benefits {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 15px;
+    background: #fffaf0;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .garlic-benefits table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .garlic-benefits th, .garlic-benefits td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .garlic-benefits th {
+    background-color: #f4e1c1;
+    color: #333;
+  }
+
+  .garlic-benefits tr:hover {
+    background-color: #f9f0d9;
+  }
+
+  /* Sección de abono */
+  .soil-fertilizer {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #f9fff0;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .soil-fertilizer ul {
+    list-style-type: none;
+    padding: 0;
+  }
+
+  .soil-fertilizer li {
+    padding: 10px 0;
+    border-bottom: 1px dashed #c4d3a2;
+  }
+
+  .soil-fertilizer li strong {
+    color: #6b8e23;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+  .carousel {
+    height: 200px; /* más pequeño en pantallas chicas */
+  }
+}
+
+  @media (max-width: 600px) {
+    .garlic-benefits table, .garlic-benefits th, .garlic-benefits td {
+      display: block;
+      width: 100%;
+    }
+    .garlic-benefits th {
+      display: none;
+    }
+    .garlic-benefits td {
+      padding-left: 50%;
+      position: relative;
+    }
+    .garlic-benefits td::before {
+      content: attr(data-label);
+      position: absolute;
+      left: 10px;
+      font-weight: bold;
+    }
+  }
+    /* Responsive */
+  @media (max-width: 600px) {
+    .garlic-benefits table, .garlic-benefits th, .garlic-benefits td {
+      display: block;
+      width: 100%;
+    }
+    .garlic-benefits th {
+      display: none;
+    }
+    .garlic-benefits td {
+      padding-left: 50%;
+      position: relative;
+    }
+    .garlic-benefits td::before {
+      content: attr(data-label);
+      position: absolute;
+      left: 10px;
+      font-weight: bold;
+    }
+  }
+
+
+
+
+
+
+
+

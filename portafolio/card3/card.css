@@ -1,0 +1,64 @@
+body {
+      font-family: Arial, sans-serif;
+      background: #f4fff0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c5f2d;
+    }
+
+    .botones {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .mostrar-btn {
+      background-color: #77dd77;
+    }
+
+    .mostrar-btn:hover {
+      background-color: #5cb85c;
+    }
+
+    .volver-btn {
+      background-color: #9999ff;
+    }
+
+    .volver-btn:hover {
+      background-color: #6666ff;
+    }
+
+    .info {
+      margin-top: 20px;
+      padding: 20px;
+      background-color: #e0ffe0;
+      border-radius: 10px;
+      display: none;
+    }
+
+    .animada {
+      animation: entrada 0.8s ease-out forwards;
+    }
+
+    @keyframes entrada {
+      0% {
+        transform: scale(0.8);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }

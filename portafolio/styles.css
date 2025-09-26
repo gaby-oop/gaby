@@ -1,0 +1,176 @@
+
+.padre{
+display: flex;
+position: relative;   /* <-- necesario */
+z-index: 1;
+flex-flow: column nowrap;
+font-family: 'Montserrat', sans-serif;
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+}
+#particles-js {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;             /* arriba del fondo, pero debajo del contenido */
+  pointer-events: none;
+ 
+}
+
+header{
+    background-color:rgb(252, 252, 252);
+}
+
+h1{
+  font-size: 3em; /* Más grande */
+  font-family: 'Segoe UI', sans-serif; /* Fuente moderna */
+  color: #4A4A4A; /* Gris elegante */
+  text-align: center;
+  margin-top: 40px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.1); /* Sombra suave */;
+}
+.mini-menu a {
+  text-decoration: none;
+}
+
+#unico {
+  display: flex;
+  align-items: center;       /* Centra verticalmente texto e imagen */
+  justify-content: center;   /* Centra horizontalmente todo */
+  gap: 30px;                 /* Espacio entre texto e imagen */
+  padding: 2%;
+  flex-wrap: wrap;           /* Hace que en pantallas pequeñas se acomoden uno debajo del otro */
+}
+
+#unico img {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  height: 330px;
+  width: 330px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+#unico p {
+  max-width: 500px;          /* Para que el texto no se estire demasiado */
+  font-size: 1.1em;
+  color: #000000;
+  line-height: 1.6;          /* Mejor legibilidad */
+  text-align: justify;       /* Opcional: texto justificado */
+}
+
+
+
+
+
+
+.menu{
+height: 100px;
+background: rgba(0, 0, 0, .1);
+display: flex;
+flex-flow: row nowrap;
+align-items: center;
+
+} 
+.logo{
+flex: 1 1 auto;
+font-size: 30px;/**/
+}
+.logo a {
+color:rgb(0, 0, 0);
+}
+.logo a:hover{
+color: mediumblue;;
+}
+.nav{
+
+flex: 5 1 auto;  /**/
+display: flex;
+flex-flow: row nowrap;
+
+}
+.mini-menu a {
+
+        color: rgb(0, 0, 0);
+        font-size: 1rem;
+        text-transform: uppercase;
+        padding: 0 10px;
+        letter-spacing: 1px;/* para separar las letras*/
+        }
+        .mini-menu a:hover{
+                color:rgb(0, 76, 255); 
+                }
+            .social{
+                flex: 1 1 auto;
+                display: flex;
+            }
+                .social a {
+                color:rgb(0, 76, 255); 
+                font-size: 18px;
+                padding: 0 5px;
+            }   
+                .social a:hover{
+                color:rgb(0, 76, 255); 
+                }
+    
+        .car_proyects{
+        border: 1px solid #000000;
+        padding: 2%;
+        margin: 2%;
+        display: flex;
+        justify-content: space-around;/* Para separar las cards */
+        background-color: #c8cfc1;
+        flex-flow: row wrap; 
+        }
+        .card1,.card2, .card3 {
+        width: 18rem;
+        border: 1px solid #000000;
+        margin: 2%;
+        padding: 1%;
+        }
+        .card1{
+            background-color: rgb(249, 250, 250);
+        }
+        .card2{
+            background-color: rgb(130, 112, 181);
+        }
+        .card3 {
+            background-color: darkkhaki;
+            }
+
+@media all and ( max-width:1342px){
+    .section{
+        flex-direction: column;
+
+    }
+    .menu{
+        flex-direction: column;
+        height: auto;
+    }
+    .aside{
+      display: flex;
+      justify-content: center;
+    }
+    h1{
+        font-size: 15px;
+    }
+
+    }
+
+@media all and (max-width:645px){
+    .off{
+        display: none;
+    }
+    .nav a{
+        font-size: 25px;
+    }
+}
+@media all and (max-width:400px){
+    .aside{
+        flex-direction: column;
+    }
+}
